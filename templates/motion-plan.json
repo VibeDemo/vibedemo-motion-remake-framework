@@ -1,0 +1,27 @@
+{
+  "title": "your-video-code-driven",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "durationFrames": 900,
+  "tokensCss": "/recipes/your-video/assets/tokens.css",
+  "audio": "assets/audio.wav",
+  "scenes": [
+    {
+      "type": "hero-title",
+      "startFrame": 0,
+      "durationFrames": 90,
+      "background": "#0b1020",
+      "kicker": "Product launch",
+      "title": "Ship motion that feels alive.",
+      "subtitle": "Turn screenshots and scripts into launch-ready video."
+    },
+    {
+      "type": "kinetic-words",
+      "startFrame": 90,
+      "durationFrames": 60,
+      "background": "linear-gradient(135deg, #22d3ee 0%, #0c4a6e 100%)",
+      "words": ["Build", "Deploy", "Scale"]
+    }
+  ]
+}

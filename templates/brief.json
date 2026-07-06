@@ -1,0 +1,11 @@
+{
+  "title": "your-video",
+  "productName": "Product Name",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "sourceVideo": "/absolute/path/to/reference.mp4",
+  "durationSeconds": 30.0,
+  "style": "dark_cyan_tech",
+  "pattern": "product_launch"
+}
