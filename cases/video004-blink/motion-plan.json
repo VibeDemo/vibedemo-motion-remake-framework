@@ -1,0 +1,181 @@
+{
+  "title": "video004-code-driven",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "durationFrames": 1170,
+  "tokensCss": "/recipes/video004/assets/tokens.css",
+  "audio": "assets/audio.wav",
+  "scenes": [
+    {
+      "type": "landing-hero",
+      "startFrame": 0,
+      "durationFrames": 60,
+      "background": "linear-gradient(135deg, #e0f2fe 0%, #bae6fd 40%, #7dd3fc 100%)",
+      "bgCircles": false,
+      "title": "Discover the Perfect AI Tool for Every Task",
+      "subtitle": "From idea to deployed product in one prompt.",
+      "cta": "Start Building",
+      "cards": [
+        { "stat": "2,000+", "label": "Apps shipped" },
+        { "stat": "50x", "label": "Faster launch" },
+        { "stat": "99%", "label": "Uptime" }
+      ]
+    },
+    {
+      "type": "prompt-panel",
+      "startFrame": 60,
+      "durationFrames": 60,
+      "background": "radial-gradient(circle at 50% 130%, #0ea5e9 0%, #0c4a6e 35%, #082f49 65%, #020617 100%)",
+      "bgCircles": false,
+      "placeholder": "Build me an AI tools directory website",
+      "tags": ["Websites", "Web Apps", "Mobile Apps", "iOS Games"]
+    },
+    {
+      "type": "landing-hero",
+      "startFrame": 120,
+      "durationFrames": 60,
+      "background": "linear-gradient(135deg, #e0f2fe 0%, #bae6fd 40%, #7dd3fc 100%)",
+      "bgCircles": false,
+      "title": "Transform Your Business with Digital Excellence",
+      "subtitle": "AI builds the software. You steer the strategy.",
+      "cta": "Learn More",
+      "cards": [
+        { "stat": "10x", "label": "ROI average" },
+        { "stat": "1 day", "label": "To first demo" }
+      ]
+    },
+    {
+      "type": "prompt-cards",
+      "startFrame": 180,
+      "durationFrames": 60,
+      "background": "radial-gradient(circle at 50% 130%, #0ea5e9 0%, #0c4a6e 35%, #082f49 65%, #020617 100%)",
+      "bgCircles": false,
+      "cards": [
+        { "title": "Build HubSpot-like CRM", "meta": "Sales" },
+        { "title": "Build a Bloomberg-style trading dashboard", "meta": "Finance" },
+        { "title": "Build a brutalist-style team chat app like Discord", "meta": "Web Apps" }
+      ]
+    },
+    {
+      "type": "app-showcase",
+      "startFrame": 240,
+      "durationFrames": 120,
+      "background": "linear-gradient(135deg, #22d3ee 0%, #0ea5e9 25%, #0c4a6e 70%, #020617 100%)",
+      "bgCircles": false,
+      "cards": [
+        { "title": "CRM Dashboard", "type": "rows" },
+        { "title": "Trading View", "type": "bars" },
+        { "title": "Team Chat", "type": "rows" },
+        { "title": "Analytics", "type": "line" }
+      ]
+    },
+    {
+      "type": "kinetic-words",
+      "startFrame": 360,
+      "durationFrames": 60,
+      "background": "linear-gradient(135deg, #22d3ee 0%, #0ea5e9 25%, #0c4a6e 70%, #020617 100%)",
+      "bgCircles": false,
+      "words": ["Beautiful by default"]
+    },
+    {
+      "type": "kinetic-words",
+      "startFrame": 420,
+      "durationFrames": 60,
+      "background": "linear-gradient(135deg, #22d3ee 0%, #0ea5e9 25%, #0c4a6e 70%, #020617 100%)",
+      "bgCircles": false,
+      "words": ["Build like a 100x engineer"]
+    },
+    {
+      "type": "model-graph",
+      "startFrame": 480,
+      "durationFrames": 60,
+      "background": "radial-gradient(circle at 50% 50%, #0c4a6e 0%, #082f49 40%, #020617 90%)",
+      "bgCircles": false,
+      "nodes": [
+        { "label": "Opus 4", "x": 20, "y": 25, "highlight": true },
+        { "label": "GPT-4o", "x": 80, "y": 22, "highlight": true },
+        { "label": "Sonnet 4", "x": 15, "y": 55 },
+        { "label": "o3", "x": 50, "y": 38, "highlight": true },
+        { "label": "o4-mini", "x": 85, "y": 55, "highlight": true },
+        { "label": "2.5 Pro", "x": 35, "y": 78 },
+        { "label": "2.5 Flash", "x": 72, "y": 80 }
+      ]
+    },
+    {
+      "type": "code-editor",
+      "startFrame": 540,
+      "durationFrames": 60,
+      "background": "radial-gradient(circle at 50% 130%, #0ea5e9 0%, #0c4a6e 35%, #082f49 65%, #020617 100%)",
+      "bgCircles": false,
+      "code": [
+        "<span class=\"comment\">// Supports looooooong codebases</span>",
+        "<span class=\"kw\">const</span> files = <span class=\"fn\">loadRepo</span>({",
+        "  path: <span class=\"str\">\"/src\"</span>,",
+        "  recursive: <span class=\"kw\">true</span>,",
+        "});",
+        "",
+        "<span class=\"fn\">analyzeContext</span>(files);"
+      ]
+    },
+    {
+      "type": "testimonial-bubbles",
+      "startFrame": 600,
+      "durationFrames": 180,
+      "background": "radial-gradient(circle at 25% 50%, #0ea5e9 0%, #0c4a6e 35%, #082f49 65%, #020617 100%)",
+      "bgCircles": false,
+      "cards": [
+        { "quote": "Ridiculous. This is honestly ridiculous how FAST it works.", "name": "David", "role": "Startup Founder" },
+        { "quote": "Made $500 in my first week. Bink paid for itself already.", "name": "Lisa", "role": "Entrepreneur" },
+        { "quote": "Built what my agency quoted $30K for, in 4 hours.", "name": "Anna", "role": "Freelancer" },
+        { "quote": "Best UI I've seen. Even better than Lovable which I currently use.", "name": "Alex", "role": "Frontend Developer" },
+        { "quote": "ZERO backend experience. Built a full SaaS anyway!", "name": "Sam", "role": "Designer" },
+        { "quote": "I don't need a technical co-founder anymore. Just need Bink.", "name": "Mike", "role": "Solo Founder" }
+      ]
+    },
+    {
+      "type": "kinetic-words",
+      "startFrame": 780,
+      "durationFrames": 60,
+      "background": "linear-gradient(135deg, #22d3ee 0%, #0ea5e9 25%, #0c4a6e 70%, #020617 100%)",
+      "bgCircles": false,
+      "words": ["You prompt."]
+    },
+    {
+      "type": "kinetic-words",
+      "startFrame": 840,
+      "durationFrames": 60,
+      "background": "linear-gradient(135deg, #22d3ee 0%, #0ea5e9 25%, #0c4a6e 70%, #020617 100%)",
+      "bgCircles": false,
+      "words": ["Blink builds."]
+    },
+    {
+      "type": "result-panel",
+      "startFrame": 900,
+      "durationFrames": 60,
+      "background": "linear-gradient(135deg, #22d3ee 0%, #0ea5e9 25%, #0c4a6e 70%, #020617 100%)",
+      "bgCircles": false,
+      "title": "Validate Your Ideas with AI Customer Interviews",
+      "subtitle": "Generate landing pages, interview scripts, and insights in one prompt.",
+      "cta": "Get Started",
+      "sidebarTitle": "Pages"
+    },
+    {
+      "type": "kinetic-words",
+      "startFrame": 960,
+      "durationFrames": 60,
+      "background": "linear-gradient(135deg, #22d3ee 0%, #0ea5e9 25%, #0c4a6e 70%, #020617 100%)",
+      "bgCircles": false,
+      "words": ["0-click Deploy"]
+    },
+    {
+      "type": "search-cta",
+      "startFrame": 1020,
+      "durationFrames": 150,
+      "background": "radial-gradient(circle at 30% 50%, #0ea5e9 0%, #0c4a6e 25%, #082f49 55%, #020617 100%)",
+      "bgCircles": false,
+      "text": "interview.ai",
+      "subtitle": "Start building your next product"
+    }
+  ]
+}

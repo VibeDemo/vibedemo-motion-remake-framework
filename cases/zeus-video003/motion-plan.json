@@ -1,0 +1,124 @@
+{
+  "title": "Zeus AI - Video 3 style demo",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "durationFrames": 614,
+  "tokensCss": "/tokens-zeus.css",
+  "audio": "assets/audio.wav",
+  "scenes": [
+    {
+      "type": "doc-cards",
+      "startFrame": 0,
+      "durationFrames": 57,
+      "background": "#f5f5f7",
+      "title1": "Company knowledge",
+      "title2": "Organized and searchable",
+      "cards": [
+        { "side": "left", "icon": "🧠", "title": "Company Brain", "body": "Sources, skills, and operating knowledge in one place." },
+        { "side": "right", "icon": "🔍", "title": "Find answers fast", "body": "Search skills and open refund-handling playbooks." }
+      ]
+    },
+    {
+      "type": "kinetic-words",
+      "startFrame": 57,
+      "durationFrames": 66,
+      "background": "#f5f5f7",
+      "words": ["Company Brain", "AI Teammates", "Projects", "Assistant"]
+    },
+    {
+      "type": "ui-screen",
+      "startFrame": 123,
+      "durationFrames": 54,
+      "background": "radial-gradient(circle at 50% 40%, #ffffff 0%, #eef1f5 100%)",
+      "video": { "src": "/mnt/c/Users/72988/Desktop/VibeDemo-repos/vibedemo-api/.data/captures/zeus-fix-20260622T203856-final2/raw-video-with-cursor.webm", "start": 0.4, "end": 15.8 },
+      "preset": "centerHold",
+      "overlayTitle": "Company Brain",
+      "titleStart": 0.1,
+      "titleStyle": { "left": "90px", "top": "14px", "color": "#1d1d1f" }
+    },
+    {
+      "type": "ui-screen",
+      "startFrame": 177,
+      "durationFrames": 54,
+      "background": "radial-gradient(circle at 50% 40%, #ffffff 0%, #eef1f5 100%)",
+      "video": { "src": "/mnt/c/Users/72988/Desktop/VibeDemo-repos/vibedemo-api/.data/captures/zeus-fix-20260622T203856-final2/raw-video-with-cursor.webm", "start": 15.8, "end": 45.7 },
+      "preset": "sweepFromRight",
+      "overlayTitle": "AI Teammate",
+      "titleStart": 0.2,
+      "titleStyle": { "left": "90px", "top": "14px", "color": "#1d1d1f" }
+    },
+    {
+      "type": "face-grid",
+      "startFrame": 231,
+      "durationFrames": 60,
+      "background": "#f5f5f7",
+      "title": "Your AI workforce",
+      "columns": 4,
+      "people": [
+        { "name": "Tom", "initials": "T" },
+        { "name": "Ava", "initials": "A" },
+        { "name": "Leo", "initials": "L" },
+        { "name": "Maya", "initials": "M" },
+        { "name": "Kai", "initials": "K" },
+        { "name": "Zoe", "initials": "Z" },
+        { "name": "Dan", "initials": "D" },
+        { "name": "Ivy", "initials": "I" }
+      ]
+    },
+    {
+      "type": "ui-screen",
+      "startFrame": 291,
+      "durationFrames": 54,
+      "background": "radial-gradient(circle at 50% 40%, #ffffff 0%, #eef1f5 100%)",
+      "video": { "src": "/mnt/c/Users/72988/Desktop/VibeDemo-repos/vibedemo-api/.data/captures/zeus-fix-20260622T203856-final2/raw-video-with-cursor.webm", "start": 45.7, "end": 51.8 },
+      "preset": "sweepFromLeft",
+      "overlayTitle": "Projects",
+      "titleStart": 0.2,
+      "titleStyle": { "left": "90px", "top": "14px", "color": "#1d1d1f" }
+    },
+    {
+      "type": "ui-screen",
+      "startFrame": 345,
+      "durationFrames": 54,
+      "background": "radial-gradient(circle at 50% 40%, #ffffff 0%, #eef1f5 100%)",
+      "video": { "src": "/mnt/c/Users/72988/Desktop/VibeDemo-repos/vibedemo-api/.data/captures/zeus-fix-20260622T203856-final2/raw-video-with-cursor.webm", "start": 58.3, "end": 68.333 },
+      "preset": "centerHold",
+      "overlayTitle": "Assistant",
+      "titleStart": 0.1,
+      "titleStyle": { "left": "90px", "top": "14px", "color": "#1d1d1f" },
+      "bubble": { "text": "Follow-up ready", "position": "top-right", "start": 0.3, "duration": 1.2 }
+    },
+    {
+      "type": "ui-screen",
+      "startFrame": 399,
+      "durationFrames": 44,
+      "background": "radial-gradient(circle at 50% 40%, #ffffff 0%, #eef1f5 100%)",
+      "video": { "src": "/mnt/c/Users/72988/Desktop/VibeDemo-repos/vibedemo-api/.data/captures/zeus-fix-20260622T203856-final2/raw-video-with-cursor.webm", "start": 51.8, "end": 58.3 },
+      "preset": "zoomOut",
+      "overlayTitle": "From knowledge to action",
+      "titleStart": 0.1,
+      "titleStyle": { "left": "90px", "top": "14px", "color": "#1d1d1f" }
+    },
+    {
+      "type": "testimonials",
+      "startFrame": 443,
+      "durationFrames": 96,
+      "background": "#f5f5f7",
+      "cards": [
+        { "quote": "Zeus turns our company knowledge into action.", "author": "Maya Chen", "role": "Operations Lead", "variant": "blue" },
+        { "quote": "AI teammates generate real output we can review.", "author": "Tom Reed", "role": "Product Manager", "variant": "white" },
+        { "quote": "Projects stay connected to generated work.", "author": "Ava Park", "role": "Team Operator", "variant": "white" },
+        { "quote": "The assistant closes the loop without noise.", "author": "Leo Santos", "role": "Founder", "variant": "blue" }
+      ],
+      "stats": { "label": "Time saved", "value": "10+ hrs/week" }
+    },
+    {
+      "type": "cta",
+      "startFrame": 539,
+      "durationFrames": 75,
+      "background": "#f5f5f7",
+      "texts": ["Save hours every week", "Get Zeus AI"]
+    }
+  ]
+}

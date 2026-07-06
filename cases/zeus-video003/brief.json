@@ -1,0 +1,11 @@
+{
+  "title": "zeus-video003",
+  "productName": "Zeus AI",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "sourceVideo": "/path/to/zeus-reference.mp4",
+  "durationSeconds": 20.5,
+  "style": "light_enterprise",
+  "pattern": "ai_teammates_demo"
+}
